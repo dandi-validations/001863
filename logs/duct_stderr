@@ -1,0 +1,73 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:45:04,297 [    INFO] Validating 44 files
+2026-12-15 02:45:14,037 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:14,060 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:14,284 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:14,619 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:15,285 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:15,482 [    INFO] [1/44] sub-2191/sub-2191_ses-2191-25.nwb: OK
+2026-12-15 02:45:15,606 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:15,662 [    INFO] [2/44] sub-2191/sub-2191_ses-2191-21.nwb: OK
+2026-12-15 02:45:15,741 [    INFO] [3/44] sub-2185/sub-2185_ses-2185-41.nwb: OK
+2026-12-15 02:45:15,852 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:15,922 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:45:15,988 [    INFO] [4/44] sub-2185/sub-2185_ses-2185-40.nwb: OK
+2026-12-15 02:45:16,687 [    INFO] [5/44] sub-2212/sub-2212_ses-2212-16.nwb: OK
+2026-12-15 02:45:16,989 [    INFO] [6/44] sub-2212/sub-2212_ses-2212-13.nwb: OK
+2026-12-15 02:45:17,380 [    INFO] [7/44] sub-2210/sub-2210_ses-2210-17.nwb: OK
+2026-12-15 02:45:17,472 [    INFO] [8/44] sub-2210/sub-2210_ses-2210-13.nwb: OK
+2026-12-15 02:45:19,254 [    INFO] [9/44] sub-2213/sub-2213_ses-2213-14.nwb: OK
+2026-12-15 02:45:20,060 [    INFO] [10/44] sub-2213/sub-2213_ses-2213-18.nwb: OK
+2026-12-15 02:45:20,207 [    INFO] [11/44] sub-2202/sub-2202_ses-2202-19.nwb: OK
+2026-12-15 02:45:20,293 [    INFO] [12/44] sub-2202/sub-2202_ses-2202-14.nwb: OK
+2026-12-15 02:45:20,871 [    INFO] [13/44] sub-2197/sub-2197_ses-2197-19.nwb: OK
+2026-12-15 02:45:21,294 [    INFO] [14/44] sub-2174/sub-2174_ses-2174-56.nwb: OK
+2026-12-15 02:45:21,389 [    INFO] [15/44] sub-2197/sub-2197_ses-2197-17.nwb: OK
+2026-12-15 02:45:21,460 [    INFO] [16/44] sub-2174/sub-2174_ses-2174-57.nwb: OK
+2026-12-15 02:45:23,365 [    INFO] [17/44] sub-2205/sub-2205_ses-2205-12.nwb: OK
+2026-12-15 02:45:23,884 [    INFO] [18/44] sub-2205/sub-2205_ses-2205-16.nwb: OK
+2026-12-15 02:45:24,543 [    INFO] [19/44] sub-2204/sub-2204_ses-2204-17.nwb: OK
+2026-12-15 02:45:24,674 [    INFO] [20/44] sub-2209/sub-2209_ses-2209-18.nwb: OK
+2026-12-15 02:45:25,020 [    INFO] [21/44] sub-2204/sub-2204_ses-2204-22.nwb: OK
+2026-12-15 02:45:25,692 [    INFO] [22/44] sub-2201/sub-2201_ses-2201-21.nwb: OK
+2026-12-15 02:45:25,767 [    INFO] [23/44] sub-2209/sub-2209_ses-2209-14.nwb: OK
+2026-12-15 02:45:25,980 [    INFO] [24/44] sub-2201/sub-2201_ses-2201-16.nwb: OK
+2026-12-15 02:45:27,294 [    INFO] [25/44] sub-2183/sub-2183_ses-2183-33.nwb: OK
+2026-12-15 02:45:28,023 [    INFO] [26/44] sub-2183/sub-2183_ses-2183-34.nwb: OK
+2026-12-15 02:45:28,038 [    INFO] [27/44] sub-2181/sub-2181_ses-2181-42.nwb: OK
+2026-12-15 02:45:29,054 [    INFO] [28/44] sub-2195/sub-2195_ses-2195-20.nwb: OK
+2026-12-15 02:45:29,684 [    INFO] [29/44] sub-2195/sub-2195_ses-2195-17.nwb: OK
+2026-12-15 02:45:29,989 [    INFO] [30/44] sub-2203/sub-2203_ses-2203-18.nwb: OK
+2026-12-15 02:45:30,822 [    INFO] [31/44] sub-2181/sub-2181_ses-2181-41.nwb: OK
+2026-12-15 02:45:31,530 [    INFO] [32/44] sub-2182/sub-2182_ses-2182-31.nwb: OK
+2026-12-15 02:45:31,568 [    INFO] [33/44] sub-2196/sub-2196_ses-2196-18.nwb: OK
+2026-12-15 02:45:32,005 [    INFO] [34/44] sub-2196/sub-2196_ses-2196-16.nwb: OK
+2026-12-15 02:45:32,037 [    INFO] [35/44] sub-2203/sub-2203_ses-2203-13.nwb: OK
+2026-12-15 02:45:32,618 [    INFO] [36/44] sub-2182/sub-2182_ses-2182-32.nwb: OK
+2026-12-15 02:45:35,042 [    INFO] [37/44] sub-2211/sub-2211_ses-2211-17.nwb: OK
+2026-12-15 02:45:35,264 [    INFO] [38/44] sub-2211/sub-2211_ses-2211-13.nwb: OK
+2026-12-15 02:45:35,317 [    INFO] [39/44] sub-2200/sub-2200_ses-2200-19.nwb: OK
+2026-12-15 02:45:35,627 [    INFO] [40/44] sub-2198/sub-2198_ses-2198-19.nwb: OK
+2026-12-15 02:45:35,743 [    INFO] [41/44] sub-2200/sub-2200_ses-2200-14.nwb: OK
+2026-12-15 02:45:35,973 [    INFO] [42/44] sub-2198/sub-2198_ses-2198-17.nwb: OK
+2026-12-15 02:45:36,218 [    INFO] [43/44] sub-2208/sub-2208_ses-2208-14.nwb: OK
+2026-12-15 02:45:36,263 [    INFO] [44/44] sub-2208/sub-2208_ses-2208-18.nwb: OK
+2026-12-15 02:45:37,568 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 44
+By severity:
+  INFO: 44
+By validator:
+  dandi: 44
+By standard:
+  DANDI-LAYOUT: 44
+2026-12-15 02:45:37,568 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.45.02Z-3851.log
+2026-12-15 02:45:38,186 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.45.38Z-15103.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
